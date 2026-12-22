@@ -22,7 +22,7 @@ Subiksha-Portfolio/
 ├── assets/
 │   ├── images/
 │   └── resume/
-│       └── Subiksha_R_Resume.pdf   (add your own resume PDF here)
+│       └── R Subiksha Resume.pdf
 └── README.md
 ```
 
@@ -42,10 +42,10 @@ The current hero uses a custom CSS illustration and the project card uses inline
 The resume PDF is stored at this relative path:
 
 ```text
-assets/resume/Subiksha_R_Resume.pdf
+resume/R Subiksha Resume.pdf
 ```
 
-There is currently no resume download button on the website. If you decide to add one later, link to the path above from `index.html`. Note that static-site assets can still be opened directly by URL when deployed; remove the PDF from `assets/resume/` as well if you do not want it included in the published site.
+The resume download button in `index.html` links to `resume/R Subiksha Resume.pdf`. Static-site assets can still be opened directly by URL when deployed.
 
 ## Customize personal details
 
