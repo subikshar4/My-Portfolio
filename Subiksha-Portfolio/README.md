@@ -1,6 +1,6 @@
 # Subiksha R — Personal Portfolio
 
-A responsive, dark-themed personal portfolio for Subiksha R, a third-year B.Tech Artificial Intelligence and Data Science student and aspiring data analyst. It presents her profile, technical skills, education, internships, certifications, and verified links to her public GitHub projects in a lightweight static site.
+A responsive, dark-themed personal portfolio for Subiksha R, a B.Tech Artificial Intelligence and Data Science student. It presents her academic profile, technical skills, internships, project, certifications, and contact links in a lightweight static site.
 
 ## Technologies
 
